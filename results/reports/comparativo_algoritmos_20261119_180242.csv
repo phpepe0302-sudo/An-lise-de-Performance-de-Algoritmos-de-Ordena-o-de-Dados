@@ -1,0 +1,6 @@
+﻿algoritmo,tamanho_n,criterio,ordem,tempo_ms,tempo_s,comparacoes,trocas,atribuicoes
+Bubble Sort,1000,Data e Hora (cronológica),Crescente,326.923,0.326923,166164,15111,30222
+Insertion Sort,1000,Data e Hora (cronológica),Crescente,26.072,0.026072,16110,0,17109
+Merge Sort,1000,Data e Hora (cronológica),Crescente,21.604,0.021604,5517,0,20000
+Quick Sort,1000,Data e Hora (cronológica),Crescente,19.145,0.019145,15008,2005,5009
+Heap Sort,1000,Data e Hora (cronológica),Crescente,26.894,0.026894,16676,9147,18294

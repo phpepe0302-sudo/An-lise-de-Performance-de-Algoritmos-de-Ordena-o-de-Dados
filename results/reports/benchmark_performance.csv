@@ -1,0 +1,26 @@
+﻿algoritmo,complexidade,tamanho_n,criterio,ordem,tempo_ms,tempo_s,comparacoes,trocas,atribuicoes,tipo_medicao
+Bubble Sort,O(n²),1000,Data/Hora,Crescente,409.019,0.409019,166164,15111,30222,Medição Real
+Insertion Sort,O(n²),1000,Data/Hora,Crescente,99.382,0.099382,16110,0,17109,Medição Real
+Merge Sort,O(n log n),1000,Data/Hora,Crescente,81.633,0.081633,5517,0,20000,Medição Real
+Quick Sort,O(n log n),1000,Data/Hora,Crescente,18.708,0.018708,15008,2005,5009,Medição Real
+Heap Sort,O(n log n),1000,Data/Hora,Crescente,109.104,0.109104,16676,9147,18294,Medição Real
+Bubble Sort,O(n²),5000,Data/Hora,Crescente,27966.132,27.966132,12485097,6102869,12205738,Medição Real
+Insertion Sort,O(n²),5000,Data/Hora,Crescente,12204.724,12.204724,6107861,0,6112867,Medição Real
+Merge Sort,O(n log n),5000,Data/Hora,Crescente,334.813,0.334813,56804,0,130000,Medição Real
+Quick Sort,O(n log n),5000,Data/Hora,Crescente,135.555,0.135555,92962,20860,46719,Medição Real
+Heap Sort,O(n log n),5000,Data/Hora,Crescente,228.678,0.228678,107613,57029,114058,Medição Real
+Bubble Sort,O(n²),10000,Data/Hora,Crescente,110416.039,110.416039,49977795,24706423,49412846,Medição Real
+Insertion Sort,O(n²),10000,Data/Hora,Crescente,47207.76,47.20776,24716417,0,24726421,Medição Real
+Merge Sort,O(n log n),10000,Data/Hora,Crescente,397.16,0.39716,123577,0,280000,Medição Real
+Quick Sort,O(n log n),10000,Data/Hora,Crescente,253.125,0.253125,191619,46896,103791,Medição Real
+Heap Sort,O(n log n),10000,Data/Hora,Crescente,693.146,0.693146,235199,123927,247854,Medição Real
+Bubble Sort,O(n²),25000,Data/Hora,Crescente,690100.241,690.100241,312361218,154415143,308830287,Projetado O(n²)
+Insertion Sort,O(n²),25000,Data/Hora,Crescente,295048.499,295.048499,154477606,0,154540131,Projetado O(n²)
+Merge Sort,O(n log n),25000,Data/Hora,Crescente,1212.926,1.212926,341695,0,750000,Medição Real
+Quick Sort,O(n log n),25000,Data/Hora,Crescente,800.229,0.800229,518032,132626,290251,Medição Real
+Heap Sort,O(n log n),25000,Data/Hora,Crescente,1401.718,1.401718,654779,343145,686290,Medição Real
+Bubble Sort,O(n²),50000,Data/Hora,Crescente,2760400.965,2760.400965,1249444875,617660575,1235321150,Projetado O(n²)
+Insertion Sort,O(n²),50000,Data/Hora,Crescente,1180193.995,1180.193995,617910425,0,618160525,Projetado O(n²)
+Merge Sort,O(n log n),50000,Data/Hora,Crescente,2664.793,2.664793,733133,0,1600000,Medição Real
+Quick Sort,O(n log n),50000,Data/Hora,Crescente,2186.024,2.186024,1074944,289923,629845,Medição Real
+Heap Sort,O(n log n),50000,Data/Hora,Crescente,2962.394,2.962394,1408952,736299,1472598,Medição Real
